@@ -1,0 +1,3 @@
+- Deploy
+  - Heroku Config
+  - Auth0 Config
