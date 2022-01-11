@@ -1,1 +1,0 @@
-This is how you configure Auth0
